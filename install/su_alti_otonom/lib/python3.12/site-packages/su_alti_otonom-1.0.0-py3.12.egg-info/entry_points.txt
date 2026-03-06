@@ -1,0 +1,5 @@
+[console_scripts]
+derinlik_kontrol = su_alti_otonom.derinlik_kontrol:main
+gorev_kontrol = su_alti_otonom.gorev_kontrol:main
+goruntu_isleme = su_alti_otonom.goruntu_isleme:main
+otonom_surus = su_alti_otonom.otonom_surus:main

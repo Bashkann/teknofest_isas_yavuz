@@ -1,0 +1,51 @@
+running egg_info
+creating ../../build/su_alti_otonom/su_alti_otonom.egg-info
+writing ../../build/su_alti_otonom/su_alti_otonom.egg-info/PKG-INFO
+writing dependency_links to ../../build/su_alti_otonom/su_alti_otonom.egg-info/dependency_links.txt
+writing entry points to ../../build/su_alti_otonom/su_alti_otonom.egg-info/entry_points.txt
+writing requirements to ../../build/su_alti_otonom/su_alti_otonom.egg-info/requires.txt
+writing top-level names to ../../build/su_alti_otonom/su_alti_otonom.egg-info/top_level.txt
+writing manifest file '../../build/su_alti_otonom/su_alti_otonom.egg-info/SOURCES.txt'
+reading manifest file '../../build/su_alti_otonom/su_alti_otonom.egg-info/SOURCES.txt'
+writing manifest file '../../build/su_alti_otonom/su_alti_otonom.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build
+creating /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib
+creating /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib/su_alti_otonom
+copying su_alti_otonom/otonom_surus.py -> /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib/su_alti_otonom
+copying su_alti_otonom/derinlik_kontrol.py -> /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib/su_alti_otonom
+copying su_alti_otonom/__init__.py -> /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib/su_alti_otonom
+copying su_alti_otonom/goruntu_isleme.py -> /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib/su_alti_otonom
+copying su_alti_otonom/gorev_kontrol.py -> /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib/su_alti_otonom
+running install
+running install_lib
+creating /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom
+copying /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib/su_alti_otonom/otonom_surus.py -> /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom
+copying /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib/su_alti_otonom/derinlik_kontrol.py -> /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom
+copying /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib/su_alti_otonom/__init__.py -> /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom
+copying /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib/su_alti_otonom/goruntu_isleme.py -> /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom
+copying /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib/su_alti_otonom/gorev_kontrol.py -> /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom
+byte-compiling /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom/otonom_surus.py to otonom_surus.cpython-312.pyc
+byte-compiling /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom/derinlik_kontrol.py to derinlik_kontrol.cpython-312.pyc
+byte-compiling /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom/goruntu_isleme.py to goruntu_isleme.cpython-312.pyc
+byte-compiling /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom/gorev_kontrol.py to gorev_kontrol.cpython-312.pyc
+running install_data
+creating /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/share/ament_index
+creating /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/share/ament_index/resource_index
+creating /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/share/ament_index/resource_index/packages
+copying resource/su_alti_otonom -> /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/share/ament_index/resource_index/packages
+copying package.xml -> /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/share/su_alti_otonom
+creating /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/share/su_alti_otonom/worlds
+copying worlds/parkur.world -> /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/share/su_alti_otonom/worlds
+creating /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/share/su_alti_otonom/launch
+copying launch/teknofest_launch.py -> /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/share/su_alti_otonom/launch
+running install_egg_info
+Copying ../../build/su_alti_otonom/su_alti_otonom.egg-info to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom-1.0.0-py3.12.egg-info
+running install_scripts
+Installing derinlik_kontrol script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+Installing gorev_kontrol script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+Installing goruntu_isleme script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+Installing otonom_surus script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+writing list of installed files to '/home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/install.log'
