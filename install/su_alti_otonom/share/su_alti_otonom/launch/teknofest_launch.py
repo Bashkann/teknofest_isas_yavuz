@@ -57,4 +57,6 @@ def generate_launch_description():
         )
     ])
 
-    return LaunchDescription([gazebo, bridge, goruntu, derinlik, surus, gorev])
+    dalga = Node(package='su_alti_otonom', executable='dalga_sim', name='dalga_sim', output='screen')
+
+    return LaunchDescription([gazebo, bridge, goruntu, derinlik, surus, gorev, dalga])

@@ -1,4 +1,5 @@
 [console_scripts]
+dalga_sim = su_alti_otonom.dalga_sim:main
 derinlik_kontrol = su_alti_otonom.derinlik_kontrol:main
 gorev_kontrol = su_alti_otonom.gorev_kontrol:main
 goruntu_isleme = su_alti_otonom.goruntu_isleme:main

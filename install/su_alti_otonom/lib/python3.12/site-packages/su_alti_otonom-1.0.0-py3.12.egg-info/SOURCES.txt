@@ -11,6 +11,7 @@ setup.py
 launch/teknofest_launch.py
 resource/su_alti_otonom
 su_alti_otonom/__init__.py
+su_alti_otonom/dalga_sim.py
 su_alti_otonom/derinlik_kontrol.py
 su_alti_otonom/gorev_kontrol.py
 su_alti_otonom/goruntu_isleme.py

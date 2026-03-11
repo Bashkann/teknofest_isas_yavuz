@@ -30,6 +30,7 @@ setup(
             'derinlik_kontrol = su_alti_otonom.derinlik_kontrol:main',
             'otonom_surus     = su_alti_otonom.otonom_surus:main',
             'gorev_kontrol    = su_alti_otonom.gorev_kontrol:main',
+            'dalga_sim        = su_alti_otonom.dalga_sim:main',
         ],
     },
 )
