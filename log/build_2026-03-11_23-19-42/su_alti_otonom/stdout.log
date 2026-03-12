@@ -1,0 +1,26 @@
+running egg_info
+writing ../../build/su_alti_otonom/su_alti_otonom.egg-info/PKG-INFO
+writing dependency_links to ../../build/su_alti_otonom/su_alti_otonom.egg-info/dependency_links.txt
+writing entry points to ../../build/su_alti_otonom/su_alti_otonom.egg-info/entry_points.txt
+writing requirements to ../../build/su_alti_otonom/su_alti_otonom.egg-info/requires.txt
+writing top-level names to ../../build/su_alti_otonom/su_alti_otonom.egg-info/top_level.txt
+reading manifest file '../../build/su_alti_otonom/su_alti_otonom.egg-info/SOURCES.txt'
+writing manifest file '../../build/su_alti_otonom/su_alti_otonom.egg-info/SOURCES.txt'
+running build
+running build_py
+copying su_alti_otonom/goruntu_isleme.py -> /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib/su_alti_otonom
+running install
+running install_lib
+copying /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build/lib/su_alti_otonom/goruntu_isleme.py -> /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom
+byte-compiling /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom/goruntu_isleme.py to goruntu_isleme.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom-1.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/su_alti_otonom/su_alti_otonom.egg-info to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom-1.0.0-py3.12.egg-info
+running install_scripts
+Installing dalga_sim script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+Installing derinlik_kontrol script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+Installing gorev_kontrol script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+Installing goruntu_isleme script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+Installing otonom_surus script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+writing list of installed files to '/home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/install.log'

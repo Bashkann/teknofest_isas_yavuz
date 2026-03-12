@@ -9,7 +9,7 @@
       <render_engine>ogre2</render_engine>
     </plugin>
     <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"></plugin>
-
+      <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact"></plugin>
     <light type="directional" name="sun">
       <cast_shadows>true</cast_shadows>
       <pose>0 0 10 0 0 0</pose>
@@ -169,7 +169,7 @@
     </model>
 
     <model name="teknofest_auv">
-      <pose>-1.0 0.0 2.5 0 0 0</pose>
+      <pose>-4.0 2.0 2.5 0 0 0</pose>
       <link name="base_link">
         <visual name="govde_visual">
           <geometry><box><size>0.8 0.4 0.3</size></box></geometry>
@@ -240,6 +240,14 @@
           <update_rate>50</update_rate>
           <topic>/teknofest/imu</topic>
         </sensor>
+        <sensor name="carpisma_sensor" type="contact">
+  <contact>
+    <collision>govde_collision</collision>
+  </contact>
+  <always_on>true</always_on>
+  <update_rate>50</update_rate>
+  <topic>/teknofest/carpisma</topic>
+</sensor>
       </link>
       <plugin filename="gz-sim-velocity-control-system"
               name="gz::sim::systems::VelocityControl">

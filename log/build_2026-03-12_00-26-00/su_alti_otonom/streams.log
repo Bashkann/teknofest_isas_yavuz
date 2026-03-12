@@ -1,0 +1,26 @@
+[0.628s] Invoking command in '/home/kaan/TEKNOFEST_TEMA1/src/su_alti_otonom': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/su_alti_otonom build --build-base /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build install --record /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/install.log --single-version-externally-managed install_data
+[0.807s] running egg_info
+[0.815s] writing ../../build/su_alti_otonom/su_alti_otonom.egg-info/PKG-INFO
+[0.816s] writing dependency_links to ../../build/su_alti_otonom/su_alti_otonom.egg-info/dependency_links.txt
+[0.816s] writing entry points to ../../build/su_alti_otonom/su_alti_otonom.egg-info/entry_points.txt
+[0.816s] writing requirements to ../../build/su_alti_otonom/su_alti_otonom.egg-info/requires.txt
+[0.816s] writing top-level names to ../../build/su_alti_otonom/su_alti_otonom.egg-info/top_level.txt
+[0.833s] reading manifest file '../../build/su_alti_otonom/su_alti_otonom.egg-info/SOURCES.txt'
+[0.834s] writing manifest file '../../build/su_alti_otonom/su_alti_otonom.egg-info/SOURCES.txt'
+[0.834s] running build
+[0.834s] running build_py
+[0.834s] running install
+[0.839s] running install_lib
+[0.848s] running install_data
+[0.848s] copying worlds/parkur.world -> /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/share/su_alti_otonom/worlds
+[0.848s] running install_egg_info
+[0.858s] removing '/home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom-1.0.0-py3.12.egg-info' (and everything under it)
+[0.858s] Copying ../../build/su_alti_otonom/su_alti_otonom.egg-info to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages/su_alti_otonom-1.0.0-py3.12.egg-info
+[0.859s] running install_scripts
+[0.928s] Installing dalga_sim script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+[0.928s] Installing derinlik_kontrol script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+[0.928s] Installing gorev_kontrol script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+[0.928s] Installing goruntu_isleme script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+[0.929s] Installing otonom_surus script to /home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/su_alti_otonom
+[0.929s] writing list of installed files to '/home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/install.log'
+[0.945s] Invoked command in '/home/kaan/TEKNOFEST_TEMA1/src/su_alti_otonom' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaan/TEKNOFEST_TEMA1/install/su_alti_otonom/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/su_alti_otonom build --build-base /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/build install --record /home/kaan/TEKNOFEST_TEMA1/build/su_alti_otonom/install.log --single-version-externally-managed install_data

@@ -64,7 +64,8 @@ class GoruntIsleme(Node):
         self._son_kamera_t = now
 
         try:
-            frame = self.bridge.imgmsg_to_cv2(msg, desired_encoding='bgr8')
+            frame = self.bridge.imgmsg_to_cv2(msg, desired_encoding='rgb8')
+            frame = cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
         except Exception as e:
             self.get_logger().error(f'Goruntu donusum hatasi: {e}')
             return
